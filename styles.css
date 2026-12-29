@@ -328,7 +328,12 @@ code {
   position: relative;
   z-index: 2;
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
-  max-width: 600px;
+}
+
+.hero-content > .eyebrow,
+.hero-content > .hero-title,
+.hero-content > .hero-copy {
+  max-width: 520px;
 }
 
 .eyebrow {
@@ -513,6 +518,10 @@ code {
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
+}
+
+.product-card > div:nth-child(2) {
+  flex: 1;
 }
 
 .product-media-btn {
