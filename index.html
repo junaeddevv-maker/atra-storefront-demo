@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATRA — Quiet Luxury Fragrances · Bangladesh</title>
+    <meta
+      name="description"
+      content="Small-batch Eau de Parfum and pure alcohol-free attar oils blended for Bangladesh weather. Cash on Delivery nationwide with instant WhatsApp ordering."
+    />
+    <meta name="theme-color" content="#F6F2EC" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#collection">Skip to collection</a>
+
+    <div class="announcement-bar" role="region" aria-label="Shipping information">
+      <span>Cash on Delivery across 64 districts</span>
+      <span class="dot" aria-hidden="true">·</span>
+      <span>Free delivery over ৳3,500</span>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" id="brand-name" aria-label="ATRA Home">ATRA</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#collection">Collection</a>
+          <a href="#craft">Craft</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <button
+          type="button"
+          class="bag-trigger"
+          id="open-bag-btn"
+          aria-label="Open order bag"
+        >
+          <span>Bag</span>
+          <span class="bag-count" id="bag-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Editorial Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <picture class="hero-media">
+          <img
+            src="assets/hero.jpg"
+            alt="Fluted glass perfume bottle filled with amber fragrance resting on a warm travertine stone plinth in afternoon light"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">Small-Batch Atelier · Dhaka</p>
+          <h1 id="hero-title" class="hero-title">
+            Quiet scents,<br />made to linger.
+          </h1>
+          <p class="hero-copy">
+            High-concentration Eau de Parfum and pure attar oils crafted for warm Bangladesh days and cool evenings. Order in 30 seconds — pay cash on delivery.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary" id="hero-shop-btn">Explore Collection</a>
+            <button
+              type="button"
+              class="btn btn-text"
+              id="hero-discovery-btn"
+              data-quickview="discovery-set"
+            >
+              Try Discovery Set — ৳950
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Minimal Trust Hairline Band -->
+      <section class="trust-band" aria-label="Store guarantees">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <p class="trust-label">Cash on Delivery</p>
+            <p class="trust-detail">All 64 districts nationwide</p>
+          </div>
+          <div class="trust-item">
+            <p class="trust-label">24–48h Dispatch</p>
+            <p class="trust-detail">Fast courier inside Dhaka</p>
+          </div>
+          <div class="trust-item">
+            <p class="trust-label">24–28% Oil Strength</p>
+            <p class="trust-detail">Blended for humid climates</p>
+          </div>
+          <div class="trust-item">
+            <p class="trust-label">7-Day Exchange</p>
+            <p class="trust-detail">On sealed unopened bottles</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Collection -->
+      <section class="section collection-section" id="collection" aria-labelledby="collection-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">The Collection</p>
+              <h2 id="collection-heading" class="section-title">Signature Releases</h2>
+            </div>
+
+            <div class="filter-tabs" role="group" aria-label="Filter fragrances by category" id="filter-tabs">
+              <button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="Eau de Parfum" aria-pressed="false">Eau de Parfum</button>
+              <button type="button" class="filter-btn" data-filter="Attar Oil" aria-pressed="false">Attar Oil</button>
+              <button type="button" class="filter-btn" data-filter="Discovery" aria-pressed="false">Discovery</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="product-grid">
+            <!-- Populated cleanly from config.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Craft Split -->
+      <section class="section craft-section" id="craft" aria-labelledby="craft-heading">
+        <div class="container craft-grid">
+          <div class="craft-media">
+            <img
+              src="assets/discovery-set.jpg"
+              alt="Four slender glass fragrance sample vials arranged on raw cream linen"
+              width="900"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="craft-copy">
+            <p class="eyebrow">Try Without Risk</p>
+            <h2 id="craft-heading" class="section-title">
+              Never blind-buy a full bottle again.
+            </h2>
+            <p class="body-text">
+              Fragrance changes on every skin. Our Discovery Coffret gives you four generous 5 ml sprays so you can wear each scent through morning commutes, office AC, and evening heat before choosing a full bottle.
+            </p>
+            <dl class="craft-metrics">
+              <div>
+                <dt>Includes</dt>
+                <dd>4 × 5 ml glass atomizers</dd>
+              </div>
+              <div>
+                <dt>Bottle Credit</dt>
+                <dd>৳300 off any 50 ml purchase</dd>
+              </div>
+              <div>
+                <dt>Delivery</dt>
+                <dd>Cash on delivery nationwide</dd>
+              </div>
+            </dl>
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="craft-add-discovery-btn"
+              data-add-direct="discovery-set"
+            >
+              Add Discovery Coffret — ৳950
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- How Ordering Works (No Cluttered Icons) -->
+      <section class="section process-section" aria-labelledby="process-heading">
+        <div class="container">
+          <p class="eyebrow">Effortless Checkout</p>
+          <h2 id="process-heading" class="section-title">No account. No DM wait.</h2>
+          <div class="process-grid">
+            <article class="process-step">
+              <span class="step-num">01</span>
+              <h3>Choose your scent &amp; size</h3>
+              <p>Inspect top, heart, and base notes right on the page and add to your bag.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-num">02</span>
+              <h3>Enter delivery details</h3>
+              <p>Pick Inside Dhaka (৳70) or Outside Dhaka (৳120) — total calculates instantly.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-num">03</span>
+              <h3>Confirm on WhatsApp</h3>
+              <p>One tap opens WhatsApp with your formatted order summary. Pay cash when it arrives.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessible Native FAQ Accordion -->
+      <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+        <div class="container faq-layout">
+          <div>
+            <p class="eyebrow">Questions</p>
+            <h2 id="faq-heading" class="section-title">Before you order</h2>
+            <p class="body-text">
+              Clear answers on delivery times, longevity in humid weather, and our exchange policy.
+            </p>
+          </div>
+          <div class="accordion" id="faq-list">
+            <!-- Populated from config.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-wordmark">ATRA</span>
+          <p>Small-batch fragrances crafted for Bangladesh. Orders confirmed directly via WhatsApp with nationwide Cash on Delivery.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#collection">Collection</a>
+          <a href="#craft">Discovery Set</a>
+          <a href="#faq">FAQ</a>
+          <button type="button" class="link-btn" id="footer-bag-btn">Open Bag</button>
+        </div>
+      </div>
+      <div class="container footer-legal">
+        <span>© 2026 ATRA Atelier — Demo storefront concept.</span>
+        <span>Customize WhatsApp number &amp; catalog inside <code>config.js</code>.</span>
+      </div>
+    </footer>
+
+    <!-- Mobile Sticky Order Bar (only visible when bag has items) -->
+    <div class="mobile-bag-bar" id="mobile-bag-bar" hidden>
+      <div class="mobile-bag-summary">
+        <span id="mobile-bag-items">0 items</span>
+        <strong id="mobile-bag-total">৳0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-sm" id="mobile-open-bag-btn">
+        Checkout
+      </button>
+    </div>
+
+    <!-- Product Quick-View Modal (Native <dialog>) -->
+    <dialog id="product-dialog" class="modal-dialog" closedby="any" aria-labelledby="qv-title">
+      <div class="qv-layout">
+        <button type="button" class="icon-close" id="close-qv-btn" aria-label="Close product details">
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="qv-media">
+          <img id="qv-img" src="assets/oud-nocturne.jpg" alt="" width="600" height="800" />
+        </div>
+        <div class="qv-body">
+          <p class="eyebrow" id="qv-code">NO. 01 · Eau de Parfum</p>
+          <h1 id="qv-title" class="qv-title">Oud Nocturne</h1>
+          <p class="qv-price" id="qv-price">৳1,450</p>
+          <p class="body-text" id="qv-desc"></p>
+
+          <dl class="qv-specs">
+            <div>
+              <dt>Strength</dt>
+              <dd id="qv-strength"></dd>
+            </div>
+            <div>
+              <dt>Longevity</dt>
+              <dd id="qv-longevity"></dd>
+            </div>
+            <div>
+              <dt>Occasion</dt>
+              <dd id="qv-bestfor"></dd>
+            </div>
+          </dl>
+
+          <div class="qv-notes">
+            <p class="meta-heading">Scent Architecture</p>
+            <ul>
+              <li><strong>Top:</strong> <span id="qv-note-top"></span></li>
+              <li><strong>Heart:</strong> <span id="qv-note-heart"></span></li>
+              <li><strong>Base:</strong> <span id="qv-note-base"></span></li>
+            </ul>
+          </div>
+
+          <div class="qv-size-group">
+            <p class="meta-heading">Select Size</p>
+            <div class="size-options" id="qv-sizes" role="group" aria-label="Select bottle size"></div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" id="qv-add-btn">
+            Add to Bag — ৳1,450
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Slide-Over Order Bag & COD Checkout Drawer (Native <dialog>) -->
+    <dialog id="bag-dialog" class="drawer-dialog" closedby="any" aria-labelledby="bag-title">
+      <div class="drawer-inner">
+        <div class="drawer-header">
+          <div>
+            <p class="eyebrow">Cash on Delivery</p>
+            <h1 id="bag-title" class="drawer-title">Your Order Bag</h1>
+          </div>
+          <button type="button" class="icon-close" id="close-bag-btn" aria-label="Close order bag">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+
+        <div class="drawer-body">
+          <div id="bag-empty" class="bag-empty">
+            <p>Your bag is currently empty.</p>
+            <button type="button" class="btn btn-outline" id="bag-browse-btn">Browse Fragrances</button>
+          </div>
+
+          <div id="bag-filled" hidden>
+            <ul class="bag-list" id="bag-list"></ul>
+
+            <div class="delivery-zone">
+              <p class="meta-heading">Delivery Area</p>
+              <div class="zone-options" role="radiogroup" aria-label="Delivery area">
+                <label class="zone-option">
+                  <input type="radio" name="deliveryZone" value="dhaka" checked />
+                  <span>Inside Dhaka</span>
+                  <strong id="fee-dhaka">৳70</strong>
+                </label>
+                <label class="zone-option">
+                  <input type="radio" name="deliveryZone" value="outside" />
+                  <span>Outside Dhaka</span>
+                  <strong id="fee-outside">৳120</strong>
+                </label>
+              </div>
+              <p class="shipping-note" id="shipping-note"></p>
+            </div>
+
+            <dl class="bag-totals">
+              <div>
+                <dt>Subtotal</dt>
+                <dd id="bag-subtotal">৳0</dd>
+              </div>
+              <div>
+                <dt>Delivery</dt>
+                <dd id="bag-delivery">৳70</dd>
+              </div>
+              <div class="total-row">
+                <dt>Total (Cash on Delivery)</dt>
+                <dd id="bag-total">৳0</dd>
+              </div>
+            </dl>
+
+            <form id="cod-form" class="cod-form" novalidate>
+              <p class="meta-heading">Delivery Details</p>
+
+              <div class="field">
+                <label for="cust-name">Full Name</label>
+                <input
+                  type="text"
+                  id="cust-name"
+                  name="custName"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  placeholder="e.g., Tanvir Ahmed"
+                  data-error="cust-name-error"
+                />
+                <div id="cust-name-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Please enter your full name (at least 2 characters).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cust-phone">Mobile Number (WhatsApp preferred)</label>
+                <span id="cust-phone-hint" class="hint">Format: 01XXXXXXXXX (11-digit BD number)</span>
+                <input
+                  type="tel"
+                  id="cust-phone"
+                  name="custPhone"
+                  required
+                  inputmode="tel"
+                  autocomplete="tel"
+                  pattern="^(?:\+?88)?01[3-9]\d{8}$"
+                  placeholder="017XXXXXXXX"
+                  aria-describedby="cust-phone-hint"
+                  data-error="cust-phone-error"
+                />
+                <div id="cust-phone-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Enter a valid 11-digit Bangladesh mobile number (e.g., 01712345678).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cust-address">Full Delivery Address</label>
+                <span id="cust-address-hint" class="hint">Include house/road, area, and district</span>
+                <textarea
+                  id="cust-address"
+                  name="custAddress"
+                  required
+                  minlength="8"
+                  rows="2"
+                  autocomplete="street-address"
+                  placeholder="House 12, Road 4, Dhanmondi, Dhaka"
+                  aria-describedby="cust-address-hint"
+                  data-error="cust-address-error"
+                ></textarea>
+                <div id="cust-address-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Enter your complete street address and area so the courier can reach you.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cust-note">Order Note <span class="optional">(optional)</span></label>
+                <input
+                  type="text"
+                  id="cust-note"
+                  name="custNote"
+                  placeholder="Gift wrap, preferred delivery time, etc."
+                />
+              </div>
+
+              <div class="checkout-actions">
+                <button type="submit" class="btn btn-primary btn-full" id="whatsapp-order-btn">
+                  Order via WhatsApp
+                </button>
+                <button type="button" class="btn btn-outline btn-full" id="copy-order-btn">
+                  Copy Order Summary (for Messenger)
+                </button>
+              </div>
+              <p class="form-micro-note">
+                Nothing is charged now. Confirm details with our team on WhatsApp or Messenger before shipping.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Non-blocking Toast Announcement -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
