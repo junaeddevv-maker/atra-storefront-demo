@@ -2,43 +2,56 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ATRA — Quiet Luxury Fragrances · Bangladesh</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ATRA — Small-Batch Fragrances for Bangladesh</title>
     <meta
       name="description"
-      content="Small-batch Eau de Parfum and pure alcohol-free attar oils blended for Bangladesh weather. Cash on Delivery nationwide with instant WhatsApp ordering."
+      content="24–28% oil strength Eau de Parfum and pure alcohol-free attar blended for Dhaka humidity. Nationwide Cash on Delivery with instant WhatsApp ordering."
     />
-    <meta name="theme-color" content="#F6F2EC" />
+    <meta name="theme-color" content="#F4EFE7" />
+    <meta property="og:title" content="ATRA — Small-Batch Fragrances for Bangladesh" />
+    <meta
+      property="og:description"
+      content="Built for heat. Worn past midnight. Order in 30 seconds via WhatsApp with nationwide Cash on Delivery."
+    />
+    <meta property="og:type" content="website" />
     <link
       rel="icon"
       type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231B1714'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23F6F2EC'%3EA%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2316120F'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23F4EFE7'%3EA%3C/text%3E%3C/svg%3E"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+    <link rel="preload" as="image" href="assets/hero.webp" type="image/webp" fetchpriority="high" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#collection">Skip to collection</a>
 
-    <div class="announcement-bar" role="region" aria-label="Shipping information">
-      <span>Cash on Delivery across 64 districts</span>
-      <span class="dot" aria-hidden="true">·</span>
-      <span>Free delivery over ৳3,500</span>
+    <!-- Non-blocking Intro Curtain (GPU transform sweep, never traps scroll or LCP) -->
+    <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
+      <div class="intro-curtain-inner">
+        <span class="intro-mark">ATRA</span>
+        <span class="intro-rule"></span>
+        <span class="intro-sub">Dhaka Atelier</span>
+      </div>
     </div>
+
+    <!-- Hairline Scroll Progress Indicator (1:1 scroll-synced) -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
     <header class="site-header" id="site-header">
       <div class="container header-inner">
         <a href="#top" class="brand-wordmark" id="brand-name" aria-label="ATRA Home">ATRA</a>
 
         <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#manifesto">Philosophy</a>
           <a href="#collection">Collection</a>
-          <a href="#craft">Craft</a>
+          <a href="#ritual">Ritual</a>
           <a href="#faq">FAQ</a>
         </nav>
 
@@ -55,70 +68,119 @@
     </header>
 
     <main id="top">
-      <!-- Editorial Hero -->
-      <section class="hero" aria-labelledby="hero-title">
-        <picture class="hero-media">
-          <img
-            src="assets/hero.jpg"
-            alt="Fluted glass perfume bottle filled with amber fragrance resting on a warm travertine stone plinth in afternoon light"
-            width="1600"
-            height="900"
-            fetchpriority="high"
-            decoding="async"
-          />
-        </picture>
+      <!-- 1. Full-Viewport 3D Editorial Hero Stage -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-stage" id="hero-stage">
+          <picture class="hero-media" id="hero-media">
+            <source srcset="assets/hero.webp" type="image/webp" />
+            <img
+              src="assets/hero.jpg"
+              alt="Fluted glass perfume bottle filled with amber fragrance on warm travertine stone in dappled afternoon light"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
         <div class="hero-scrim" aria-hidden="true"></div>
-        <div class="container hero-content">
-          <p class="eyebrow">Small-Batch Atelier · Dhaka</p>
-          <h1 id="hero-title" class="hero-title">
-            Quiet scents,<br />made to linger.
-          </h1>
-          <p class="hero-copy">
-            High-concentration Eau de Parfum and pure attar oils crafted for warm Bangladesh days and cool evenings. Order in 30 seconds — pay cash on delivery.
-          </p>
-          <div class="hero-actions">
-            <a href="#collection" class="btn btn-primary" id="hero-shop-btn">Explore Collection</a>
-            <button
-              type="button"
-              class="btn btn-text"
-              id="hero-discovery-btn"
-              data-quickview="discovery-set"
-            >
-              Try Discovery Set — ৳950
-            </button>
+
+        <div class="container hero-layout">
+          <div class="hero-content" id="hero-content">
+            <p class="eyebrow">Small-Batch Dhaka Atelier</p>
+            <h1 id="hero-title" class="hero-title">
+              Built for heat.<br />
+              <em>Worn past midnight.</em>
+            </h1>
+            <p class="hero-copy">
+              24–28% oil strength Eau de Parfum and pure attar blended for Dhaka humidity. Confirm on WhatsApp in 30 seconds; pay cash at your door.
+            </p>
+            <div class="hero-actions">
+              <a href="#collection" class="btn btn-primary" id="hero-shop-btn">Shop the 4 Releases</a>
+              <button
+                type="button"
+                class="btn btn-text"
+                id="hero-discovery-btn"
+                data-quickview="discovery-set"
+              >
+                Try 4 Samples — ৳950
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-footline">
+            <ul class="hero-meta" aria-label="Shipping guarantees">
+              <li>64 Districts COD</li>
+              <li>24–48h Dhaka Dispatch</li>
+              <li>Free Delivery over ৳3,500</li>
+            </ul>
+            <a href="#manifesto" class="scroll-cue" aria-label="Scroll to philosophy">
+              <span class="scroll-cue-label">Scroll</span>
+              <span class="scroll-cue-line" aria-hidden="true"></span>
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- Minimal Trust Hairline Band -->
-      <section class="trust-band" aria-label="Store guarantees">
-        <div class="container trust-grid">
-          <div class="trust-item">
-            <p class="trust-label">Cash on Delivery</p>
-            <p class="trust-detail">All 64 districts nationwide</p>
+      <!-- 2. Word-by-Word Scroll-Lit Manifesto & Botanical Still Life -->
+      <section class="manifesto-section" id="manifesto" aria-labelledby="manifesto-label">
+        <div class="container">
+          <div class="manifesto-head">
+            <p class="eyebrow" id="manifesto-label">Climate-Calibrated Craft</p>
+            <p class="manifesto-statement" id="manifesto-statement" data-scroll-lit>
+              Most imported sprays fade after two hours of Dhaka traffic. We bottle heavy, climate-tested oils that hold through office AC, afternoon heat, and evening rain.
+            </p>
           </div>
-          <div class="trust-item">
-            <p class="trust-label">24–48h Dispatch</p>
-            <p class="trust-detail">Fast courier inside Dhaka</p>
-          </div>
-          <div class="trust-item">
-            <p class="trust-label">24–28% Oil Strength</p>
-            <p class="trust-detail">Blended for humid climates</p>
-          </div>
-          <div class="trust-item">
-            <p class="trust-label">7-Day Exchange</p>
-            <p class="trust-detail">On sealed unopened bottles</p>
-          </div>
+
+          <figure class="editorial-frame" id="editorial-frame" data-motion="frame">
+            <div class="editorial-frame-viewport">
+              <picture>
+                <source srcset="assets/atelier-mood.webp" type="image/webp" />
+                <img
+                  src="assets/atelier-mood.jpg"
+                  alt="Raw travertine plinth holding dark smoked cedar wood chips, crimson saffron strands, green cardamom pods, dried vetiver roots, and a clear glass fragrance vial"
+                  width="1344"
+                  height="756"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figcaption class="editorial-caption">
+              <span>Raw study</span>
+              <span>Smoked cedar · Kashmiri saffron · Crushed cardamom · Vetiver root</span>
+            </figcaption>
+          </figure>
+
+          <dl class="ledger-strip" aria-label="Store guarantees">
+            <div class="ledger-item" data-reveal>
+              <dt>Oil Strength</dt>
+              <dd>24–28% Extrait &amp; EDP</dd>
+            </div>
+            <div class="ledger-item" data-reveal>
+              <dt>Wear Time</dt>
+              <dd>7–12+ hours on skin</dd>
+            </div>
+            <div class="ledger-item" data-reveal>
+              <dt>Delivery</dt>
+              <dd>64 districts Cash on Delivery</dd>
+            </div>
+            <div class="ledger-item" data-reveal>
+              <dt>Exchange</dt>
+              <dd>7 days on sealed bottles</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
-      <!-- Signature Collection -->
+      <!-- 3. Asymmetric Signature Collection (OVOI/SÉVRE 12-Col Lookbook) -->
       <section class="section collection-section" id="collection" aria-labelledby="collection-heading">
         <div class="container">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow">The Collection</p>
-              <h2 id="collection-heading" class="section-title">Signature Releases</h2>
+          <div class="section-head" data-reveal>
+            <div class="section-head-copy">
+              <p class="eyebrow">4 Small-Batch Releases</p>
+              <h2 id="collection-heading" class="section-title">Choose your daily rotation.</h2>
+              <p class="section-micro">Tap any bottle or Notes for oil %, wear time, and scent architecture.</p>
             </div>
 
             <div class="filter-tabs" role="group" aria-label="Filter fragrances by category" id="filter-tabs">
@@ -129,117 +191,173 @@
             </div>
           </div>
 
-          <div class="product-grid" id="product-grid">
+          <div class="product-spread" id="product-grid">
             <!-- Populated cleanly from config.js -->
           </div>
         </div>
       </section>
 
-      <!-- Editorial Craft Split -->
-      <section class="section craft-section" id="craft" aria-labelledby="craft-heading">
-        <div class="container craft-grid">
-          <div class="craft-media">
-            <img
-              src="assets/discovery-set.jpg"
-              alt="Four slender glass fragrance sample vials arranged on raw cream linen"
-              width="900"
-              height="1200"
-              loading="lazy"
-              decoding="async"
-            />
+      <!-- 4. Scroll-Velocity Editorial Ribbon (purely scroll-driven, zero auto-play) -->
+      <div class="velocity-ribbon" aria-hidden="true">
+        <div class="velocity-track" id="velocity-track">
+          <span>Smoked Cedar</span>
+          <span class="ribbon-sep"></span>
+          <span>Monsoon Vetiver</span>
+          <span class="ribbon-sep"></span>
+          <span>Kashmiri Saffron</span>
+          <span class="ribbon-sep"></span>
+          <span>28% Extrait</span>
+          <span class="ribbon-sep"></span>
+          <span>Dhaka Weather Tested</span>
+          <span class="ribbon-sep"></span>
+          <span>Cash on Delivery</span>
+          <span class="ribbon-sep"></span>
+          <span>Smoked Cedar</span>
+          <span class="ribbon-sep"></span>
+          <span>Monsoon Vetiver</span>
+          <span class="ribbon-sep"></span>
+          <span>Kashmiri Saffron</span>
+          <span class="ribbon-sep"></span>
+          <span>28% Extrait</span>
+        </div>
+      </div>
+
+      <!-- 5. Tactile Discovery & Layering Ritual Panel -->
+      <section class="section ritual-section" id="ritual" aria-labelledby="ritual-heading">
+        <div class="container ritual-grid">
+          <div class="ritual-media" data-motion="frame">
+            <picture>
+              <source srcset="assets/ritual-layering.webp" type="image/webp" />
+              <img
+                src="assets/ritual-layering.jpg"
+                alt="Hand applying amber attar oil with a slender glass wand over the inner wrist beside a faceted amber glass bottle and cream linen"
+                width="864"
+                height="1152"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </div>
-          <div class="craft-copy">
-            <p class="eyebrow">Try Without Risk</p>
-            <h2 id="craft-heading" class="section-title">
-              Never blind-buy a full bottle again.
+
+          <div class="ritual-copy" data-reveal>
+            <p class="eyebrow">Test Before You Commit</p>
+            <h2 id="ritual-heading" class="section-title">
+              Four 5 ml vials.<br />Zero blind buys.
             </h2>
             <p class="body-text">
-              Fragrance changes on every skin. Our Discovery Coffret gives you four generous 5 ml sprays so you can wear each scent through morning commutes, office AC, and evening heat before choosing a full bottle.
+              Wear each scent through real commutes, office air-conditioning, and evening heat before choosing a full bottle. Every Discovery Coffret carries ৳300 credit toward any 50 ml release.
             </p>
-            <dl class="craft-metrics">
-              <div>
-                <dt>Includes</dt>
-                <dd>4 × 5 ml glass atomizers</dd>
+
+            <div class="ritual-card" aria-label="Interactive scent layering ritual">
+              <div class="ritual-card-head">
+                <p class="meta-heading">Wear-Time Layering Guide</p>
+                <div class="ritual-tabs" role="group" aria-label="Select layering ritual" id="ritual-tabs">
+                  <!-- Populated from config.js -->
+                </div>
               </div>
-              <div>
-                <dt>Bottle Credit</dt>
-                <dd>৳300 off any 50 ml purchase</dd>
+              <p class="ritual-weather" id="ritual-weather"></p>
+              <p class="ritual-steps" id="ritual-steps"></p>
+              <div class="ritual-foot">
+                <span class="ritual-longevity" id="ritual-longevity"></span>
+                <button type="button" class="btn btn-outline btn-sm" id="ritual-add-pair-btn">
+                  Add Pairing
+                </button>
               </div>
-              <div>
-                <dt>Delivery</dt>
-                <dd>Cash on delivery nationwide</dd>
-              </div>
-            </dl>
-            <button
-              type="button"
-              class="btn btn-primary"
-              id="craft-add-discovery-btn"
-              data-add-direct="discovery-set"
-            >
-              Add Discovery Coffret — ৳950
-            </button>
+            </div>
+
+            <div class="ritual-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="craft-add-discovery-btn"
+                data-add-direct="discovery-set"
+              >
+                Add Discovery Box — ৳950
+              </button>
+              <button
+                type="button"
+                class="btn btn-text"
+                data-quickview="discovery-set"
+              >
+                Inspect 4 Vials
+              </button>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- How Ordering Works (No Cluttered Icons) -->
+      <!-- 6. Minimal Direct-Checkout Process Ledger -->
       <section class="section process-section" aria-labelledby="process-heading">
         <div class="container">
-          <p class="eyebrow">Effortless Checkout</p>
-          <h2 id="process-heading" class="section-title">No account. No DM wait.</h2>
-          <div class="process-grid">
-            <article class="process-step">
+          <div class="process-head" data-reveal>
+            <p class="eyebrow">Direct Checkout</p>
+            <h2 id="process-heading" class="section-title">Order now. Skip the DM wait.</h2>
+          </div>
+          <ol class="process-ledger">
+            <li class="process-row" data-reveal>
               <span class="step-num">01</span>
-              <h3>Choose your scent &amp; size</h3>
-              <p>Inspect top, heart, and base notes right on the page and add to your bag.</p>
-            </article>
-            <article class="process-step">
+              <h3>Pick scent and size</h3>
+              <p>Oil strength, wear time, and exact BDT prices stay visible on every card—toggle 30 ml or 50 ml directly.</p>
+            </li>
+            <li class="process-row" data-reveal>
               <span class="step-num">02</span>
-              <h3>Enter delivery details</h3>
-              <p>Pick Inside Dhaka (৳70) or Outside Dhaka (৳120) — total calculates instantly.</p>
-            </article>
-            <article class="process-step">
+              <h3>Select delivery zone</h3>
+              <p>Inside Dhaka ৳70, Outside Dhaka ৳120. Free delivery unlocks automatically at ৳3,500.</p>
+            </li>
+            <li class="process-row" data-reveal>
               <span class="step-num">03</span>
               <h3>Confirm on WhatsApp</h3>
-              <p>One tap opens WhatsApp with your formatted order summary. Pay cash when it arrives.</p>
-            </article>
-          </div>
+              <p>One tap opens a clean, formatted order summary. Pay cash only when the bottle reaches your hand.</p>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <!-- Accessible Native FAQ Accordion -->
+      <!-- 7. Editorial FAQ Accordion -->
       <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
         <div class="container faq-layout">
-          <div>
-            <p class="eyebrow">Questions</p>
-            <h2 id="faq-heading" class="section-title">Before you order</h2>
+          <div data-reveal>
+            <p class="eyebrow">Plain Answers</p>
+            <h2 id="faq-heading" class="section-title">Before you confirm</h2>
             <p class="body-text">
-              Clear answers on delivery times, longevity in humid weather, and our exchange policy.
+              Real courier times, humidity longevity, and our 7-day sealed exchange policy.
             </p>
           </div>
-          <div class="accordion" id="faq-list">
+          <div class="accordion" id="faq-list" data-reveal>
             <!-- Populated from config.js -->
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
+    <!-- 8. Monumental CAFIEA-Style Obsidian Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="container footer-top">
         <div class="footer-brand">
-          <span class="brand-wordmark">ATRA</span>
-          <p>Small-batch fragrances crafted for Bangladesh. Orders confirmed directly via WhatsApp with nationwide Cash on Delivery.</p>
+          <p class="footer-tagline">
+            Small-batch perfumes and pure attars blended for Bangladesh weather. Nationwide Cash on Delivery via WhatsApp.
+          </p>
+          <p class="footer-meta">
+            <span id="footer-city">Dhaka, Bangladesh</span> · <span id="footer-handle">@atra.scents</span>
+          </p>
         </div>
-        <div class="footer-links">
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#manifesto">Philosophy</a>
           <a href="#collection">Collection</a>
-          <a href="#craft">Discovery Set</a>
+          <a href="#ritual">Ritual</a>
           <a href="#faq">FAQ</a>
-          <button type="button" class="link-btn" id="footer-bag-btn">Open Bag</button>
-        </div>
+          <button type="button" class="footer-link-btn" id="footer-bag-btn">Open Bag</button>
+        </nav>
       </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <p class="footer-wordmark" id="footer-wordmark">ATRA</p>
+      </div>
+
       <div class="container footer-legal">
         <span>© 2026 ATRA Atelier — Demo storefront concept.</span>
-        <span>Customize WhatsApp number &amp; catalog inside <code>config.js</code>.</span>
+        <span>Update catalog &amp; WhatsApp number in <code>config.js</code>.</span>
       </div>
     </footer>
 
@@ -254,18 +372,21 @@
       </button>
     </div>
 
-    <!-- Product Quick-View Modal (Native <dialog>) -->
+    <!-- Product Quick-View Modal (Native <dialog>, h2 keeps single h1 on page) -->
     <dialog id="product-dialog" class="modal-dialog" closedby="any" aria-labelledby="qv-title">
       <div class="qv-layout">
         <button type="button" class="icon-close" id="close-qv-btn" aria-label="Close product details">
           <span aria-hidden="true">×</span>
         </button>
         <div class="qv-media">
-          <img id="qv-img" src="assets/oud-nocturne.jpg" alt="" width="600" height="800" />
+          <picture>
+            <source id="qv-img-webp" srcset="assets/oud-nocturne.webp" type="image/webp" />
+            <img id="qv-img" src="assets/oud-nocturne.jpg" alt="" width="864" height="1152" />
+          </picture>
         </div>
         <div class="qv-body">
           <p class="eyebrow" id="qv-code">NO. 01 · Eau de Parfum</p>
-          <h1 id="qv-title" class="qv-title">Oud Nocturne</h1>
+          <h2 id="qv-title" class="qv-title">Oud Nocturne</h2>
           <p class="qv-price" id="qv-price">৳1,450</p>
           <p class="body-text" id="qv-desc"></p>
 
@@ -311,7 +432,7 @@
         <div class="drawer-header">
           <div>
             <p class="eyebrow">Cash on Delivery</p>
-            <h1 id="bag-title" class="drawer-title">Your Order Bag</h1>
+            <h2 id="bag-title" class="drawer-title">Your Order Bag</h2>
           </div>
           <button type="button" class="icon-close" id="close-bag-btn" aria-label="Close order bag">
             <span aria-hidden="true">×</span>
@@ -327,6 +448,8 @@
           <div id="bag-filled" hidden>
             <ul class="bag-list" id="bag-list"></ul>
 
+            <div class="credit-banner" id="credit-banner" hidden></div>
+
             <div class="delivery-zone">
               <p class="meta-heading">Delivery Area</p>
               <div class="zone-options" role="radiogroup" aria-label="Delivery area">
@@ -341,6 +464,7 @@
                   <strong id="fee-outside">৳120</strong>
                 </label>
               </div>
+              <p class="eta-note" id="eta-note"></p>
               <p class="shipping-note" id="shipping-note"></p>
             </div>
 
@@ -448,7 +572,7 @@
     <!-- Non-blocking Toast Announcement -->
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-    <script src="config.js"></script>
-    <script src="app.js"></script>
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
   </body>
 </html>
